@@ -1,0 +1,7 @@
+# Configuración para la CLI de Supabase (opcional: también se puede hacer todo desde la web).
+# project_id se rellena al enlazar: supabase link --project-ref TU_REF
+project_id = "taller-jj-diaz"
+
+[functions.usuarios]
+# La función comprueba ella misma que quien llama es administrador
+verify_jwt = true
